@@ -32,7 +32,7 @@
   - <details>
     <summary>工具使用</summary>
 
-    - [【Profiling报错】[1.32.0.0 版本] sample-classification例程Profiling报错](【Profiling报错】[1.32.0.0 版本] sample-classification例程Profiling报错)
+    - [【Profiling报错】[1.32.0.0 版本] sample-classification例程Profiling报错](【Profiling报错】%5B1.32.0.0-版本%5D-sample-classification例程Profiling报错)
     - [【jupyter】在昇腾开发环境上使用jupyter时报错：AttributeError: type object 'IOLoop' has no attribute 'initialized'](【jupyter】在昇腾开发环境上使用jupyter时报错：AttributeError: type object 'IOLoop' has no attribute 'initialized')
     - [【MindStudio】【安装】报错  lack of _sqlite3 module](【MindStudio】【安装】报错  lack of _sqlite3 module)
     </details>
