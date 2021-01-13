@@ -8,14 +8,14 @@ Ascend软件栈20.1版本，终于发布了AscendCL的python版本，那么我�
 
 那么接下来，我们一步一步的来了解。
 
-当然，在开始之前，你也可以先将代码下下来，跑一下找下感觉：https://gitee.com/ascend/samples/tree/dev/Python/level2_simple_inference/1_classification/googlenet_imagenet_picture
+当然，在开始之前，你也可以先将代码下下来，跑一下找下感觉：https://github.com/Huawei-Ascend/samples/tree/master/Python/level2_simple_inference/1_classification/googlenet_imagenet_picture
 
 ### 模型准备
-在这里我们选用googlenet，关于googlenet的详解，以防篇幅过长，请参考这里：https://gitee.com/ascend/samples/wikis/%E5%9B%BE%E7%89%87googlenet%E5%88%86%E7%B1%BB?sort_id=3164842
+在这里我们选用googlenet，关于googlenet的详解，以防篇幅过长，请参考这里：https://github.com/Huawei-Ascend/samples/wikis/%E5%9B%BE%E7%89%87googlenet%E5%88%86%E7%B1%BB?sort_id=3164842
 如果该文章还无法让你完全理解googlenet，请移步原始模型进一步了解（https://github.com/BVLC/caffe/tree/master/models/bvlc_googlenet）
 
 #### 从modelzoo获取此应用中所需要的原始网络模型。
-https://gitee.com/ascend/modelzoo/tree/master/contrib/Research/cv/googlenet/ATC_googlenet_caffe_AE
+https://github.com/Huawei-Ascend/modelzoo/tree/master/contrib/Research/cv/googlenet/ATC_googlenet_caffe_AE
 
 ### 理解模型
 理解模型，就是通过阅读原始模型的运行脚本，或者训练源码，去弄明白原始模型的输入和输出，对应着，也就是必须搞明白原始模型的预处理过程和后处理过程。

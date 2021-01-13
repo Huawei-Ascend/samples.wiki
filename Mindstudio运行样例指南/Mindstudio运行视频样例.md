@@ -10,7 +10,7 @@
 
 部署此sample前，需要准备好以下环境：
 
-- 请确认已按照[环境准备和依赖安装](https://gitee.com/ascend/samples/blob/dev/doc/readme.md)准备好环境。
+- 请确认已按照[环境准备和依赖安装](https://github.com/Huawei-Ascend/samples/blob/dev/doc/readme.md)准备好环境。
 
 - 已完成对应产品的开发环境和运行环境安装。
 

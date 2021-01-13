@@ -113,7 +113,7 @@ Decoding（用1x1的卷积决定最终选择的某个AB对）
  **模型转换** 
 原始模型如果想要在昇腾边缘产品上跑起来，还需要将模型转换为离线模型（将开源框架的网络模型（如Caffe、TensorFlow等）以及单算子Json文件，通过ATC（Ascend Tensor Compiler）将其转换成昇腾AI处理器支持的离线模型，模型转换过程中可以实现算子调度的优化、权值数据重排、内存使用优化等，转换后的离线模型可以在单推理设备（相对于训练设备成本低很多）上脱离原始深度学习框架跑起来）。
 模型转换的相关细节，这里就不罗嗦了（详情请参考:https://support.huaweicloud.com/tg-A200dk_3000_c75/atlasatc_16_0002.html)。
-获取原始模型以及模型转换过程请参考：https://gitee.com/ascend/samples/tree/dev/python/level2_simple_inference/6_other/colorization_picture
+获取原始模型以及模型转换过程请参考：https://github.com/Huawei-Ascend/samples/tree/master/python/level2_simple_inference/6_other/colorization_picture
 
 模型转换命令：
 ```
@@ -122,7 +122,7 @@ atc --input_shape="data_l:1,1,224,224" --weight="./colorization.caffemodel" --in
 ```
 
  **模型评估** 
-参考 https://gitee.com/ascend/tools/tree/master/msame, 获取msame推理工具及使用方法。
+参考 https://github.com/Huawei-Ascend/tools/tree/master/msame, 获取msame推理工具及使用方法。
 获取到msame可执行文件之后，将待检测om文件放在model文件夹，然后进行性能测试。
 使用msame推理工具，参考如下命令，发起推理性能测试： 
 
@@ -152,8 +152,8 @@ Batch: 1, shape: 1 * 224 * 224，不带AIPP，平均推理性能10.21ms
 
 **上代码**
 完整代码请参考（目前是在dev分支，后面可能会切换到master分支）：
-python：https://gitee.com/ascend/samples/tree/dev/cplusplus/level2_simple_inference/6_other/colorization
-C++：https://gitee.com/ascend/samples/tree/dev/python/level2_simple_inference/6_other/colorization_picture
+python：https://github.com/Huawei-Ascend/samples/tree/master/cplusplus/level2_simple_inference/6_other/colorization
+C++：https://github.com/Huawei-Ascend/samples/tree/master/python/level2_simple_inference/6_other/colorization_picture
 这里只说一下业务流程关键代码；
 先说下工程下的文件：
 acl_model.py ACL模型相关的一些

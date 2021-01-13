@@ -76,7 +76,7 @@ bin文件制作步骤:
 
 使用img2bin工具将图片转换为bin文件
 
-（工具链接  https://gitee.com/ascend/tools/tree/master/img2bin ）
+（工具链接  https://github.com/Huawei-Ascend/tools/tree/master/img2bin ）
 
 转换命令参考：
 ```
@@ -157,7 +157,7 @@ python3.7.5 dump_data_conversion.pyc -type tf -target dump -i /home/HwHiAiUser/t
 
 Msame工具使用参考
 
-https://gitee.com/ascend/tools/tree/master/msame
+https://github.com/Huawei-Ascend/tools/tree/master/msame
 
         注：msame工具请勿使用码云仓上的，仓上代码无法dump数据，请根据下方链接下载工具
 
